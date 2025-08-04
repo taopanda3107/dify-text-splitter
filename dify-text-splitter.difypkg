@@ -1,0 +1,25 @@
+{
+  "name": "dify-text-splitter",
+  "version": "1.0.0",
+  "description": "一个支持MD、DOCX和TXT格式的文本切割插件，专为Dify平台设计。",
+  "author": "",
+  "license": "ISC",
+  "main": "index.js",
+  "type": "nodejs",
+  "dependencies": {
+    "docx": "^9.5.1",
+    "marked": "^16.1.2"
+  },
+  "entry": "index.js",
+  "config": {},
+  "runtime": "nodejs16",
+  "platform": "dify",
+  "supported_formats": [
+    ".md",
+    ".docx",
+    ".txt"
+  ],
+  "capabilities": [
+    "text_splitting"
+  ]
+}
