@@ -29,5 +29,16 @@
     "md",
     "docx",
     "txt"
-  ]
+  ],
+  "homepage": "https://github.com/yourusername/dify-text-splitter",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/dify-text-splitter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/dify-text-splitter/issues"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
 }
